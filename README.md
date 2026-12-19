@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@bobbylkchao](https://github.com/bobbylkchao) in [bobbylkchao/ai-phone-agent](https://github.com/bobbylkchao/ai-phone-agent).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # AI Phone Agent for Amazon Connect
 
 A ready-to-run Node.js and TypeScript kit for real AI phone calls on **Amazon
